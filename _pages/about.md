@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Esteban Pesnel's homepage"
-description: "PhD Student in Video Compression & Deep Learning. Research on neural codec wrappers, surrogate gradients, and ABR streaming. INRIA CompACT & MediaKind, Rennes."
+description: "PhD Student in Video Compression & Deep Learning. Research on neural codec wrappers, surrogate gradients, and ABR streaming. PhD intern at Disney Research|Studios, Zurich. INRIA CompACT & MediaKind, Rennes."
 author_profile: true
 layout: single
 mathjax: true
@@ -24,8 +24,6 @@ MathJax = {
 /* ── Home - Apple-like ── */
 .intro-card {
   background: var(--card-bg);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
   border: 1px solid var(--card-border);
   border-radius: var(--radius, 16px);
   padding: 1.6em 1.8em;
@@ -45,10 +43,8 @@ MathJax = {
   gap: 0.8em; margin: 1em 0 2em;
 }
 .topic-item {
-  background: linear-gradient(135deg, var(--card-bg) 0%, rgba(41,151,255,0.06) 100%);
+  background: var(--card-bg);
   border: 1px solid var(--card-border);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
   border-radius: var(--radius-sm, 10px); padding: 0.85em 1.1em;
   font-size: 0.84em; color: var(--text-secondary, #6e6e73); line-height: 1.4;
   display: flex; align-items: center; gap: 0.5em;
@@ -57,14 +53,14 @@ MathJax = {
 }
 .topic-item::before {
   content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-  background: linear-gradient(135deg, transparent 60%, rgba(255,140,66,0.06) 100%);
+  background: transparent;
   pointer-events: none;
 }
 .topic-item:hover {
   transform: translateY(-3px) scale(1.03);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  box-shadow: none;
   border-color: var(--accent);
-  background: linear-gradient(135deg, var(--card-bg) 0%, rgba(41,151,255,0.14) 100%);
+  background: var(--card-bg);
   color: var(--text-primary);
 }
 
@@ -77,8 +73,6 @@ MathJax = {
 
 .research-card {
   background: var(--card-bg); border: 1px solid var(--card-border);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
   border-radius: var(--radius, 16px); padding: 1.8em 2em; margin-bottom: 2em;
 }
 .research-card p { font-size: 0.95em; line-height: 1.85; color: var(--text); margin: 0 0 1em; }
@@ -101,46 +95,26 @@ MathJax = {
   content: '';
   position: absolute; left: 0.72em; top: 0.4em; bottom: 0.4em;
   width: 1px;
-  background: linear-gradient(to bottom, var(--accent, #2997ff) 0%, var(--separator) 100%);
+  background: var(--separator);
 }
 .timeline-item {
   position: relative; margin-bottom: 1.8em;
-  opacity: 0; transform: translateY(10px);
-  animation: timeline-in 0.6s cubic-bezier(0.25,0.46,0.45,0.94) forwards;
-}
-.timeline-item:nth-child(1) { animation-delay: 0.15s; }
-.timeline-item:nth-child(2) { animation-delay: 0.3s; }
-.timeline-item:nth-child(3) { animation-delay: 0.45s; }
-.timeline-item:nth-child(4) { animation-delay: 0.6s; }
-.timeline-item:nth-child(5) { animation-delay: 0.75s; }
-@keyframes timeline-in {
-  to { opacity: 1; transform: translateY(0); }
 }
 .timeline-item::before {
   content: '';
   position: absolute; left: -1.68em; top: 0.4em;
   width: 8px; height: 8px; border-radius: 50%;
-  background: var(--accent, #2997ff);
-  border: 2px solid var(--bg, #000);
-  box-shadow: 0 0 0 2px var(--accent, #2997ff);
-}
-.timeline-item.latest::before {
-  background: var(--accent, #2997ff);
-  animation: pulse 2.5s ease-in-out infinite;
-}
-@keyframes pulse {
-  0%, 100% { box-shadow: 0 0 0 2px var(--accent, #2997ff), 0 0 0 0 rgba(41,151,255,0.4); }
-  50%      { box-shadow: 0 0 0 2px var(--accent, #2997ff), 0 0 0 10px rgba(41,151,255,0); }
+  background: var(--accent, #1f5eb8);
 }
 .timeline-date {
-  font-size: 0.76em; font-weight: 600; color: var(--accent, #2997ff);
+  font-size: 0.76em; font-weight: 600; color: var(--accent, #1f5eb8);
   text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4em;
 }
 .timeline-content {
   font-size: 0.92em; line-height: 1.75; color: var(--text);
 }
 .timeline-content strong { color: var(--heading); }
-.timeline-content a { color: var(--accent, #2997ff); font-weight: 500; }
+.timeline-content a { color: var(--accent, #1f5eb8); font-weight: 500; }
 .timeline-pill {
   display: inline-block;
   background: var(--pill-bg); color: var(--pill-text);
@@ -154,6 +128,7 @@ MathJax = {
 <div class="intro-card">
   <p>I'm a PhD student jointly affiliated with <strong>INRIA</strong> (team CompACT) and <strong>MediaKind</strong> in Rennes, France. My research sits at the intersection of deep learning and video compression - designing neural networks that make standard codecs more efficient.</p>
   <p>Before starting my PhD, I graduated from <strong>INSA Rennes</strong> in electronics &amp; computer engineering, with an exchange semester in aerospace engineering at <strong>ÉTS Montréal</strong>.</p>
+  <p>I'm currently a <strong>PhD intern at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning methods for video compression.</p>
 </div>
 
 <!-- ══════════════ RESEARCH TOPICS ══════════════ -->
@@ -186,7 +161,15 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
 
 <div class="timeline">
 
-  <div class="timeline-item latest">
+  <div class="timeline-item">
+    <div class="timeline-date">🏰 November 2026 · Disney Research|Studios, Zurich</div>
+    <div class="timeline-content">
+      Started a <strong>PhD internship at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning for video compression.
+      <span class="timeline-pill">Internship</span>
+    </div>
+  </div>
+
+  <div class="timeline-item">
     <div class="timeline-date">🎤 September 2026 · MMSP 2026, Istanbul</div>
     <div class="timeline-content">
       Presented <strong>A Projection-Based Surrogate Gradient Interpretation for Neural Codec Wrappers</strong> (oral) at IEEE MMSP 2026 in Istanbul, Türkiye.

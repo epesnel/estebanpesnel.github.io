@@ -23,7 +23,7 @@ author_profile: false
   letter-spacing: -0.04em;
   line-height: 1;
   margin: 0;
-  background: linear-gradient(135deg, var(--accent, #2997ff) 0%, var(--accent-warm, #ff8c42) 100%);
+  background: var(--accent, #1f5eb8);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -47,17 +47,17 @@ author_profile: false
   font-size: 0.92em;
   font-weight: 600;
   color: #fff;
-  background: linear-gradient(135deg, var(--accent, #2997ff) 0%, var(--accent-warm, #ff8c42) 100%);
+  background: var(--accent, #1f5eb8);
   border: none;
   border-radius: 30px;
   text-decoration: none;
   transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  box-shadow: 0 4px 16px rgba(41, 151, 255, 0.25);
+  box-shadow: 0 4px 16px rgba(var(--accent-rgb), 0.25);
 }
 .error-page__btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(41, 151, 255, 0.35);
+  transform: none;
+  box-shadow: 0 8px 28px rgba(var(--accent-rgb), 0.35);
 }
 .error-page__divider {
   width: 48px;
@@ -65,7 +65,7 @@ author_profile: false
   margin: 0 auto 1.6em;
   border: none;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--accent, #2997ff), var(--accent-warm, #ff8c42));
+  background: var(--accent, #1f5eb8);
   opacity: 0.5;
 }
 </style>
