@@ -168,7 +168,7 @@ html body .greedy-nav .hidden-links li { display: block !important; border: none
 .sidebar.sticky .author__avatar { display: block !important; margin-bottom: 0.9em !important; }
 .sidebar.sticky .author__avatar img {
   width: 100% !important; max-width: 220px !important; height: auto !important;
-  border-radius: 0 !important; border: none !important; padding: 0 !important;
+  border-radius: 12px !important; border: none !important; padding: 0 !important;
   box-shadow: none !important; display: block !important;
 }
 .sidebar.sticky .author__content { padding: 0 !important; }
