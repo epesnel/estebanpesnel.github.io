@@ -6,7 +6,7 @@ permalink: /publication/beyond-upscaler-awareness
 title: "Beyond Upscaler Awareness: An Effective-Filter Analysis of Codec-Aware Downscaling"
 excerpt: 'What does a learned downscaler compute once the codec is in its training loop? Reading its exact per-pixel filters reveals a content-adaptive, near one-parameter family whose cutoff drops with the QP.'
 date: 2026-12-17
-venue: 'Preprint'
+venue: 'Submitted to IEEE Transactions on Image Processing'
 paperurl: '/files/beyond-upscaler-awareness.pdf'
 author_profile: false
 ---
@@ -180,7 +180,7 @@ pre.sp-bib { margin: 0; white-space: pre-wrap; color: #a0aec0; }
     <img src="{{ base_path }}/images/logos/inria.png" alt="INRIA" />
     <img src="{{ base_path }}/images/logos/mediakind.svg" alt="MediaKind" />
   </div>
-  <div class="sp-hero-venue">📝 Preprint · December 2026</div>
+  <div class="sp-hero-venue">📝 Preprint · Submitted to IEEE Transactions on Image Processing · December 2026</div>
   <div class="sp-hero-title">
     <em>Beyond Upscaler Awareness</em>: An Effective-Filter<br/>Analysis of Codec-Aware Downscaling
   </div>
