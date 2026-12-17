@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Esteban Pesnel's homepage"
-description: "PhD Student in Video Compression & Deep Learning. Research on neural codec wrappers, surrogate gradients, and ABR streaming. PhD intern at Disney Research|Studios, Zurich. INRIA CompACT & MediaKind, Rennes."
+description: "PhD in Video Compression & Deep Learning. Research on neural codec wrappers, surrogate gradients, and ABR streaming. PhD intern at Disney Research|Studios, Zurich. INRIA CompACT & MediaKind, Rennes."
 author_profile: true
 layout: single
 mathjax: true
@@ -23,7 +23,7 @@ MathJax = {
 
 <!-- ══════════════ INTRO ══════════════ -->
 <div class="intro-card">
-  <p>I'm a PhD student jointly affiliated with <strong>INRIA</strong> (team CompACT) and <strong>MediaKind</strong> in Rennes, France. My research sits at the intersection of deep learning and video compression - designing neural networks that make standard codecs more efficient.</p>
+  <p>I received my PhD in December 2026 from <strong>Université de Rennes</strong>, prepared jointly at <strong>INRIA</strong> (team CompACT) and <strong>MediaKind</strong> in Rennes, France. My research sits at the intersection of deep learning and video compression - designing neural networks that make standard codecs more efficient.</p>
   <p>Before starting my PhD, I graduated from <strong>INSA Rennes</strong> in electronics &amp; computer engineering, with an exchange semester in aerospace engineering at <strong>ÉTS Montréal</strong>.</p>
   <p>I'm currently a <strong>PhD intern at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning methods for video compression.</p>
 </div>
@@ -85,6 +85,15 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       <a href="/publication/loresnet">Details</a>
       &nbsp;·&nbsp;
       <a href="/talks/">Talks</a>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-date">Dec 2026</div>
+    <div class="timeline-content">
+      <span class="timeline-where">Université de Rennes</span>
+      Obtained my <strong>PhD</strong> on December 2: <em>Learned video downscaling for end-to-end Rate-Distortion optimization of video streaming systems</em>, prepared at INRIA (team CompACT) and MediaKind.
+      <span class="timeline-pill">PhD</span>
     </div>
   </div>
 

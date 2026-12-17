@@ -13,7 +13,7 @@ minimal_mistakes_skin    : "sunrise"
 title                    : "Esteban Pesnel"
 title_separator          : "-"
 name                     : &name "Esteban Pesnel"
-description              : &description "PhD Student in Video Compression & Deep Learning - PhD intern at Disney Research|Studios, Zurich"
+description              : &description "PhD in Video Compression & Deep Learning - PhD intern at Disney Research|Studios, Zurich"
 url                      : "https://epesnel.github.io"
 baseurl                  : "/estebanpesnel.github.io"
 repository               : "epesnel/estebanpesnel.github.io"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Esteban Pesnel"
   pronouns         : "he/him"  
-  bio              : "PhD student & intern at Disney Research|Studios"
+  bio              : "PhD in video compression & deep learning · intern at Disney Research|Studios"
   location         : "Zurich, Switzerland"
   employer         : "Disney Research|Studios (PhD Intern)"
   uri              : # URL
@@ -142,7 +142,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-card.png
-og_description           : "PhD Student in Video Compression & Deep Learning - PhD intern at Disney Research|Studios, Zurich"
+og_description           : "PhD in Video Compression & Deep Learning - PhD intern at Disney Research|Studios, Zurich"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

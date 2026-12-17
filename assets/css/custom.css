@@ -561,3 +561,21 @@ table td, table th { border: 1px solid var(--separator) !important; padding: 0.5
 .scroll-to-top { display: none !important; }
 
 .archive .page__title:empty { display: none; }
+
+/* ══════════════════════════════
+   RESUME (_pages/cv.md)
+══════════════════════════════ */
+.cv-simple h2 {
+  font-family: var(--serif) !important; font-weight: 600; font-size: 1.35em;
+  border-bottom: 1px solid var(--separator); padding-bottom: 0.25em; margin: 1.8em 0 0.6em;
+}
+.cv-lead { color: var(--text-secondary); margin: 0 0 0.5em; }
+.cv-lead a, .cv-row a { color: var(--accent); text-decoration: none; }
+.cv-lead a:hover, .cv-row a:hover { text-decoration: underline; }
+.cv-row {
+  display: grid; grid-template-columns: 9.5em 1fr; gap: 0 1em;
+  padding: 0.4em 0; font-size: 0.96em; line-height: 1.55;
+}
+.cv-when { color: var(--text-tertiary); font-size: 0.93em; padding-top: 0.05em; }
+.cv-note { color: var(--text-secondary); font-size: 0.93em; }
+@media (max-width: 600px) { .cv-row { grid-template-columns: 1fr; } }
