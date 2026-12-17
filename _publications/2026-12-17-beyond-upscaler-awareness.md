@@ -108,7 +108,7 @@ Adaptive bitrate (ABR) streaming downscales each video before encoding, usually 
     Rate-distortion results with x264, x265 and VVenC, five metrics and convex hulls over four scale factors, linked to how far the filters move.
   </div>
 </div>
-<p>This work extends our conference papers on <a href="/publication/scaled">SCALED</a> and <a href="/publication/loresnet">LoResNet</a>.</p>
+<p>This work extends our conference papers on <a href="{{ site.baseurl }}/publication/scaled">SCALED</a> and <a href="{{ site.baseurl }}/publication/loresnet">LoResNet</a>.</p>
 </div>
 
 </div><!-- end .sp -->
