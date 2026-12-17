@@ -3,8 +3,9 @@
 
 Tries the Google Scholar profile page first. Scholar often blocks
 automated requests from cloud machines (such as GitHub Actions), so if
-that fails it falls back to the Semantic Scholar API. If both fail, the
-file is left unchanged and the site keeps the last known numbers.
+that fails and the file already holds Google Scholar numbers (fetched
+earlier or entered by hand), the file is left unchanged: Semantic Scholar
+counts fewer citations, so it is only used when there is nothing better.
 """
 import datetime
 import json
@@ -55,7 +56,14 @@ def from_semantic_scholar():
 
 def main():
     stats = None
-    for fetch in (from_google_scholar, from_semantic_scholar):
+    try:
+        existing = open(OUT, encoding="utf-8").read()
+    except FileNotFoundError:
+        existing = ""
+    sources = [from_google_scholar]
+    if 'source: "Google Scholar"' not in existing:
+        sources.append(from_semantic_scholar)
+    for fetch in sources:
         try:
             stats = fetch()
             break
