@@ -162,6 +162,34 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
 <div class="timeline">
 
   <div class="timeline-item">
+    <div class="timeline-date">📝 December 2026 · New preprint</div>
+    <div class="timeline-content">
+      New preprint: <strong>Beyond Upscaler Awareness: An Effective-Filter Analysis of Codec-Aware Downscaling</strong> - what does a learned downscaler compute once the codec is in its training loop? We read its exact per-pixel filters from the network Jacobian and show how the codec bends them away from the pseudoinverse of the upscaler.
+      <span class="timeline-pill">Preprint</span>
+      <span class="timeline-pill">Journal</span><br/>
+      <a href="/files/beyond-upscaler-awareness.pdf" target="_blank">📄 PDF</a>
+      &nbsp;·&nbsp;
+      <a href="/files/beyond-upscaler-awareness-supp.pdf" target="_blank">📎 Supplementary</a>
+      &nbsp;·&nbsp;
+      <a href="/publication/beyond-upscaler-awareness">🔍 Details</a>
+    </div>
+  </div>
+
+  <div class="timeline-item">
+    <div class="timeline-date">🎤 December 2026 · VCIP 2026, Singapore</div>
+    <div class="timeline-content">
+      Presented <strong>LoResNet: Light Codec-Aware Downscaling via Latent Distillation for Real-Time ABR Streaming</strong> at IEEE VCIP 2026 in Singapore.
+      <span class="timeline-pill">Talk</span>
+      <span class="timeline-pill">Slides</span><br/>
+      <a href="/images/slides-vcip2026.pdf" target="_blank">📊 Slides (PDF)</a>
+      &nbsp;·&nbsp;
+      <a href="/publication/loresnet">🔍 Details</a>
+      &nbsp;·&nbsp;
+      <a href="/talks/">🎙 Talks</a>
+    </div>
+  </div>
+
+  <div class="timeline-item">
     <div class="timeline-date">🏰 November 2026 · Disney Research|Studios, Zurich</div>
     <div class="timeline-content">
       Started a <strong>PhD internship at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning for video compression.
