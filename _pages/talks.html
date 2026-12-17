@@ -9,6 +9,7 @@ author_profile: false
 
 {% assign poster_pdf = "/images/poster-pcs2025.pdf" | relative_url %}
 {% assign mmsp_slides_pdf = "/images/slides-mmsp2026.pdf" | relative_url %}
+{% assign vcip_slides_pdf = "/images/slides-vcip2026.pdf" | relative_url %}
 
 <style>
 /* ── Talks timeline ── */
@@ -236,8 +237,43 @@ document.addEventListener('keydown', function(e) {
 
 <div class="talks-timeline">
 
-  <!-- ── MMSP 2026 ── -->
+  <!-- ── VCIP 2026 ── -->
   <div class="tl-item tl-latest">
+    <div class="tl-date">December 15, 2026</div>
+    <div class="tl-card">
+      <div class="tl-card-body">
+        <img
+          class="poster-thumb"
+          src="{{ "/images/vcip2026-thumb.png" | relative_url }}"
+          alt="VCIP 2026 Slides"
+          onclick="openPdfModal('{{ vcip_slides_pdf }}', 'LoResNet - VCIP 2026 Slides')"
+          title="Click to view slides"
+        />
+        <div class="tl-card-info">
+          <span class="tl-type">Conference &middot; Talk</span>
+          <h4>LoResNet: Light Codec-Aware Downscaling via Latent Distillation for Real-Time ABR Streaming</h4>
+          <div class="tl-venue">IEEE VCIP 2026 &middot; SUTD, Singapore</div>
+          <div class="tl-desc">
+            Distilling a heavy codec-aware teacher into light students by copying its pre-codec latent:
+            real-time 1080p downscaling on a CPU with <strong>96-403&times; fewer FLOPs</strong> than the teacher
+            and <strong>BD-Rate (PSNR) gains up to -8.77%</strong> over Lanczos.
+          </div>
+          <div class="tl-tags">
+            <span class="tl-tag">Video Compression</span>
+            <span class="tl-tag">Knowledge Distillation</span>
+            <span class="tl-tag">Real-Time ABR</span>
+          </div>
+          <div class="tl-actions">
+            <button class="tl-btn" onclick="openPdfModal('{{ vcip_slides_pdf }}', 'LoResNet - VCIP 2026 Slides')">View Slides</button>
+            <a class="tl-btn tl-btn-outline" href="{{ vcip_slides_pdf }}" download>Download</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MMSP 2026 ── -->
+  <div class="tl-item">
     <div class="tl-date">September 2026</div>
     <div class="tl-card">
       <div class="tl-card-body">
