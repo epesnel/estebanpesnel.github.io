@@ -44,7 +44,7 @@ redirect_from:
 
 <div class="cv-row"><div class="cv-when">Nov 2026 – Feb 2027</div><div>
   <strong>PhD Intern</strong>, Disney Research|Studios, Zurich, Switzerland.
-  <div class="cv-note">Deep learning methods for video compression.</div>
+  <div class="cv-note">Deep-learning-based video processing in the context of AOM (AV2).</div>
 </div></div>
 
 <div class="cv-row"><div class="cv-when">2023 – 2026</div><div>
@@ -73,6 +73,12 @@ redirect_from:
   <strong>Part-time Lecturer</strong>, Université de Rennes (ESIR, ISTIC, M2 EEEA).
   <div class="cv-note">Video compression basics (ACV), image &amp; entropy coding, AI &amp; data science, Python / C++ programming. Fall 2025: AI tools and coding tools, M2 SIVOS.</div>
 </div></div>
+
+<h2>Academic Service</h2>
+
+<div class="cv-row"><div class="cv-when">2027</div><div><strong>Reviewer</strong>, IEEE ICASSP 2027.</div></div>
+<div class="cv-row"><div class="cv-when">2026</div><div><strong>Session Chair</strong>, Video Streaming and Delivery, IEEE VCIP 2026, Singapore.</div></div>
+<div class="cv-row"><div class="cv-when">2026</div><div><strong>Reviewer</strong>, IEEE ICIP 2026.</div></div>
 
 <h2>Publications</h2>
 

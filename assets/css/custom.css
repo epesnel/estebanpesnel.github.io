@@ -579,3 +579,10 @@ table td, table th { border: 1px solid var(--separator) !important; padding: 0.5
 .cv-when { color: var(--text-tertiary); font-size: 0.93em; padding-top: 0.05em; }
 .cv-note { color: var(--text-secondary); font-size: 0.93em; }
 @media (max-width: 600px) { .cv-row { grid-template-columns: 1fr; } }
+
+/* Citation stats line on the home page (data: _data/scholar.yml) */
+.stats-line { font-size: 0.93em; color: var(--text-secondary); margin: 0 0 1em; }
+.stats-line strong { color: var(--text-primary); font-weight: 600; }
+.stats-src { color: var(--text-tertiary); font-size: 0.92em; }
+.service-list { margin: 0 0 1em; padding-left: 1.2em; font-size: 0.96em; }
+.service-list li { margin: 0.15em 0; }

@@ -25,8 +25,18 @@ MathJax = {
 <div class="intro-card">
   <p>I received my PhD in December 2026 from <strong>Université de Rennes</strong>, prepared jointly at <strong>INRIA</strong> (team CompACT) and <strong>MediaKind</strong> in Rennes, France. My research sits at the intersection of deep learning and video compression - designing neural networks that make standard codecs more efficient.</p>
   <p>Before starting my PhD, I graduated from <strong>INSA Rennes</strong> in electronics &amp; computer engineering, with an exchange semester in aerospace engineering at <strong>ÉTS Montréal</strong>.</p>
-  <p>I'm currently a <strong>PhD intern at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning methods for video compression.</p>
+  <p>I'm currently a <strong>PhD intern at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep-learning-based video processing in the context of AOM (AV2).</p>
 </div>
+
+{% assign st = site.data.scholar %}
+{% if st and st.citations %}
+<p class="stats-line">
+  Citations <strong>{{ st.citations }}</strong>
+  &nbsp;·&nbsp; h-index <strong>{{ st.h_index }}</strong>
+  {% if st.i10_index %}&nbsp;·&nbsp; i10-index <strong>{{ st.i10_index }}</strong>{% endif %}
+  <span class="stats-src">(<a href="{{ st.url }}" target="_blank">{{ st.source }}</a>, {{ st.updated | date: "%b %Y" }})</span>
+</p>
+{% endif %}
 
 <!-- ══════════════ RESEARCH TOPICS ══════════════ -->
 <div class="hs">Research Focus</div>
@@ -52,6 +62,15 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
 
 <p>The central challenge is that conventional codecs (H.264, HEVC, ...) are <strong>non-differentiable</strong> - gradients cannot flow through them, preventing standard backpropagation across the full pipeline. My work explores strategies to overcome this barrier: surrogate gradients, differentiable proxies, and codec-aware training schemes.</p>
 </div>
+
+<!-- ══════════════ SERVICE ══════════════ -->
+<div class="hs">Academic Service</div>
+
+<ul class="service-list">
+  <li><strong>Session Chair</strong>, Video Streaming and Delivery, IEEE VCIP 2026, Singapore</li>
+  <li><strong>Reviewer</strong>, IEEE ICASSP 2027</li>
+  <li><strong>Reviewer</strong>, IEEE ICIP 2026</li>
+</ul>
 
 <!-- ══════════════ NEWS / TIMELINE ══════════════ -->
 <div class="hs">Recent Activities</div>
@@ -101,7 +120,7 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
     <div class="timeline-date">Nov 2026</div>
     <div class="timeline-content">
       <span class="timeline-where">Disney Research|Studios, Zurich</span>
-      Started a <strong>PhD internship at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep learning for video compression.
+      Started a <strong>PhD internship at Disney Research|Studios</strong> in Zurich, Switzerland, working on deep-learning-based video processing in the context of AOM (AV2).
       <span class="timeline-pill">Internship</span>
     </div>
   </div>
