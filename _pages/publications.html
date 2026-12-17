@@ -28,7 +28,7 @@ author_profile: false
     <div class="pub-list-excerpt">{{ post.excerpt }}</div>
     {% endif %}
     <div class="pub-list-footer">
-      {% if post.paperurl %}<a class="pub-btn" href="{{ post.paperurl }}" target="_blank">PDF</a>{% endif %}
+      {% if post.paperurl %}{% assign purl = post.paperurl %}{% if purl contains "://" %}{% else %}{% assign purl = purl | relative_url %}{% endif %}<a class="pub-btn" href="{{ purl }}" target="_blank">PDF</a>{% endif %}
       <a class="pub-btn" href="{{ post.url | relative_url }}">Details</a>
       {% if post.doi %}<a class="pub-btn" href="https://doi.org/{{ post.doi }}" target="_blank">DOI</a>{% endif %}
     </div>

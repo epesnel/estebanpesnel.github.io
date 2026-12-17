@@ -92,7 +92,7 @@ $$\mathbf{J}_{\text{Proj}} = \mathbf{I} - \frac{\boldsymbol{\epsilon}\,(\boldsym
 <div class="sp-eq-label">Projection-based surrogate Jacobian = SCALED gradient</div>
 </div>
 
-<p>This Jacobian is exactly equal to the SCALED surrogate gradient from <a href="/publication/scaled">our previous work</a>. This projection-based interpretation explains <em>why</em> SCALED works: its eigenvalues are bounded in \(\{0, 1\}\), preventing gradient explosion; it adapts instantly to any codec or quality setting (zero-shot); and it relies on true compression errors rather than learned approximations.</p>
+<p>This Jacobian is exactly equal to the SCALED surrogate gradient from <a href="{{ site.baseurl }}/publication/scaled">our previous work</a>. This projection-based interpretation explains <em>why</em> SCALED works: its eigenvalues are bounded in \(\{0, 1\}\), preventing gradient explosion; it adapts instantly to any codec or quality setting (zero-shot); and it relies on true compression errors rather than learned approximations.</p>
 </div>
 
 <!-- ════════════ KEY RESULTS ════════════ -->

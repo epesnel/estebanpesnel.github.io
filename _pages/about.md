@@ -84,11 +84,11 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       New preprint, submitted to <strong>IEEE Transactions on Image Processing</strong>: <strong>Beyond Upscaler Awareness: An Effective-Filter Analysis of Codec-Aware Downscaling</strong> - what does a learned downscaler compute once the codec is in its training loop? We read its exact per-pixel filters from the network Jacobian and show how the codec bends them away from the pseudoinverse of the upscaler.
       <span class="timeline-pill">Preprint</span>
       <span class="timeline-pill">Submitted</span><br/>
-      <a href="/files/beyond-upscaler-awareness.pdf" target="_blank">PDF</a>
+      <a href="{{ site.baseurl }}/files/beyond-upscaler-awareness.pdf" target="_blank">PDF</a>
       &nbsp;·&nbsp;
-      <a href="/files/beyond-upscaler-awareness-supp.pdf" target="_blank">Supplementary</a>
+      <a href="{{ site.baseurl }}/files/beyond-upscaler-awareness-supp.pdf" target="_blank">Supplementary</a>
       &nbsp;·&nbsp;
-      <a href="/publication/beyond-upscaler-awareness">Details</a>
+      <a href="{{ site.baseurl }}/publication/beyond-upscaler-awareness">Details</a>
     </div>
   </div>
 
@@ -99,11 +99,11 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       Presented <strong>LoResNet: Light Codec-Aware Downscaling via Latent Distillation for Real-Time ABR Streaming</strong> at IEEE VCIP 2026 at SUTD, Singapore, on December 15.
       <span class="timeline-pill">Talk</span>
       <span class="timeline-pill">Slides</span><br/>
-      <a href="/images/slides-vcip2026.pdf" target="_blank">Slides (PDF)</a>
+      <a href="{{ site.baseurl }}/images/slides-vcip2026.pdf" target="_blank">Slides (PDF)</a>
       &nbsp;·&nbsp;
-      <a href="/publication/loresnet">Details</a>
+      <a href="{{ site.baseurl }}/publication/loresnet">Details</a>
       &nbsp;·&nbsp;
-      <a href="/talks/">Talks</a>
+      <a href="{{ site.baseurl }}/talks/">Talks</a>
     </div>
   </div>
 
@@ -132,11 +132,11 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       Presented <strong>A Projection-Based Surrogate Gradient Interpretation for Neural Codec Wrappers</strong> (oral) at IEEE MMSP 2026 in Istanbul, Türkiye.
       <span class="timeline-pill">Oral</span>
       <span class="timeline-pill">Slides</span><br/>
-      <a href="/images/slides-mmsp2026.pdf" target="_blank">Slides (PDF)</a>
+      <a href="{{ site.baseurl }}/images/slides-mmsp2026.pdf" target="_blank">Slides (PDF)</a>
       &nbsp;·&nbsp;
-      <a href="/publication/projection-surrogate">Details</a>
+      <a href="{{ site.baseurl }}/publication/projection-surrogate">Details</a>
       &nbsp;·&nbsp;
-      <a href="/talks/">Talks</a>
+      <a href="{{ site.baseurl }}/talks/">Talks</a>
     </div>
   </div>
 
@@ -148,7 +148,7 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       <span class="timeline-pill">Accepted</span><br/>
       <a href="https://hal.science/hal-05749683" target="_blank">HAL preprint</a>
       &nbsp;·&nbsp;
-      <a href="/publication/loresnet">Details</a>
+      <a href="{{ site.baseurl }}/publication/loresnet">Details</a>
     </div>
   </div>
 
@@ -161,7 +161,7 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       <span class="timeline-pill">Oral</span><br/>
       <a href="https://hal.science/hal-05653605v1" target="_blank">HAL preprint</a>
       &nbsp;·&nbsp;
-      <a href="/publication/projection-surrogate">Details</a>
+      <a href="{{ site.baseurl }}/publication/projection-surrogate">Details</a>
     </div>
   </div>
 
@@ -174,9 +174,9 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       <span class="timeline-pill">Poster</span><br/>
       <a href="https://arxiv.org/pdf/2602.00198" target="_blank">PDF</a>
       &nbsp;·&nbsp;
-      <a href="/publication/scaled">Details</a>
+      <a href="{{ site.baseurl }}/publication/scaled">Details</a>
       &nbsp;·&nbsp;
-      <a href="/talks/">Poster</a>
+      <a href="{{ site.baseurl }}/talks/">Poster</a>
     </div>
   </div>
 
@@ -191,7 +191,7 @@ $$\hat{x} = g\!\bigl(\phi(f(x))\bigr), \qquad \min_{\theta_f,\,\theta_g}\; D(\ha
       &nbsp;·&nbsp;
       <a href="https://github.com/epesnel/net.sketch.io" target="_blank">GitHub</a>
       &nbsp;·&nbsp;
-      <a href="/projects/">Projects</a>
+      <a href="{{ site.baseurl }}/projects/">Projects</a>
     </div>
   </div>
 
