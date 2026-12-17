@@ -1,0 +1,7 @@
+# Written by scripts/update_scholar_stats.py (weekly GitHub Action). Do not edit by hand.
+source: "Semantic Scholar"
+url: "https://www.semanticscholar.org/author/2408460560"
+citations: 2
+h_index: 1
+papers: 2
+updated: "2026-12-17"
