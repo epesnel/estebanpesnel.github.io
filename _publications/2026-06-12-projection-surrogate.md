@@ -24,141 +24,6 @@ MathJax = {
 };
 </script>
 
-<style>
-/* Hide template auto-generated header */
-.page__title, .page__meta, .page__share, .page__footer-follow { display: none !important; }
-
-/* ── Base ── */
-.sp { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: var(--text); }
-
-/* ── Hero banner ── */
-.sp-hero {
-  background: var(--card-bg);
-  border: 1px solid var(--card-border);
-  border-radius: 12px; padding: 2em 2.2em 1.8em;
-  margin-bottom: 2em; color: var(--text); position: relative; overflow: hidden;
-}
-.sp-hero-logos {
-  position: absolute; top: 1.2em; right: 1.5em;
-  display: flex; align-items: center; gap: 1em;
-  opacity: 0.5; z-index: 1;
-}
-.sp-hero-logos img {
-  height: 20px; width: auto; object-fit: contain;
-  opacity: 0.5;
-}
-.sp-hero-logos img[alt="MediaKind"] {
-
-}
-.sp-hero::before {
-  content: ''; position: absolute; top: -40px; right: -40px;
-  width: 200px; height: 200px; border-radius: 50%;
-  background: rgba(var(--accent-rgb),0.06);
-}
-.sp-hero::after {
-  content: ''; position: absolute; bottom: -60px; left: 30%;
-  width: 300px; height: 300px; border-radius: 50%;
-  background: rgba(var(--accent-rgb),0.04);
-}
-.sp-hero-venue {
-  display: inline-flex; align-items: center; gap: 0.4em;
-  background: var(--accent-subtle); border: 1px solid var(--pill-border);
-  border-radius: 20px; padding: 0.25em 0.9em;
-  font-size: 0.8em; font-weight: 500; margin-bottom: 1em; color: var(--accent);
-}
-.sp-hero-title {
-  font-size: 1.5em; font-weight: 800; line-height: 1.3;
-  margin: 0 0 0.8em 0; max-width: 700px; color: var(--heading);
-}
-.sp-hero-title em { color: var(--accent); font-style: normal; }
-.sp-authors {
-  font-size: 0.88em; margin-bottom: 0.5em; opacity: 0.9; line-height: 1.8; color: var(--text);
-}
-.sp-authors .me { font-weight: 700; color: var(--accent); }
-.sp-affiliations {
-  font-size: 0.75em; opacity: 0.65; margin-bottom: 1.4em; line-height: 1.7; color: var(--text-secondary);
-}
-.sp-buttons { display: flex; flex-wrap: wrap; gap: 0.5em; }
-.sp-btn {
-  display: inline-flex; align-items: center; gap: 0.35em;
-  padding: 0.45em 1.1em; border-radius: 6px;
-  font-size: 0.82em; font-weight: 600;
-  text-decoration: none !important; cursor: pointer; border: none;
-  transition: transform 0.15s, box-shadow 0.15s;
-}
-.sp-btn:hover { transform: none; box-shadow: none; }
-.sp-btn-primary { background: rgba(var(--accent-rgb),0.2); color: var(--accent); border: 1px solid var(--pill-border); }
-.sp-btn-secondary { background: var(--accent-subtle); color: var(--accent); border: 1px solid var(--pill-border); }
-.sp-btn-secondary:hover { background: var(--accent); color: white; }
-
-/* ── Tags ── */
-.sp-tags { margin: 0 0 0.8em 0; }
-.sp-tag {
-  display: inline-block; padding: 0.2em 0.7em; border-radius: 20px;
-  font-size: 0.76em; font-weight: 500; margin: 2px;
-  background: var(--accent-warm-subtle); color: var(--accent-warm);
-  border: 1px solid rgba(var(--accent-rgb),0.15);
-}
-
-/* ── Sections ── */
-.sp-section { margin: 2em 0 0.6em; }
-.sp-section-title {
-  font-size: 1.05em; font-weight: 700; color: var(--heading);
-  
-  margin: 0 0 0.8em 0;
-}
-.sp-abstract {
-  background: var(--card-bg); border: 1px solid var(--card-border);
-  border-radius: 8px; padding: 1.1em 1.3em;
-  font-size: 0.92em; line-height: 1.8; color: var(--text);
-}
-
-/* ── Contribution grid ── */
-.sp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 0.8em; }
-.sp-card {
-  background: var(--card-bg); border: 1px solid var(--card-border);
-  border-radius: 8px; padding: 0.9em 1em;
-  font-size: 0.87em; line-height: 1.55; color: var(--text);
-  border-top: 3px solid var(--blue);
-}
-.sp-card strong { display: block; color: var(--heading); margin-bottom: 0.3em; font-size: 0.95em; }
-
-/* ── Equation blocks ── */
-.sp-eq {
-  background: var(--eq-bg); 
-  border-radius: 0 6px 6px 0; padding: 0.8em 1.2em;
-  margin: 0.8em 0; overflow-x: auto;
-}
-.sp-eq-label { font-size: 0.75em; color: var(--text-muted); text-align: right; margin-top: 0.3em; }
-
-/* ── Result cards ── */
-.sp-results { display: flex; flex-wrap: wrap; gap: 0.8em; margin: 0.8em 0 1.4em; }
-.sp-result {
-  border-radius: 10px; padding: 1em 1.4em; text-align: center;
-  min-width: 120px; flex: 1;
-}
-.sp-result-a { background: var(--accent-subtle); color: var(--accent); }
-.sp-result-b { background: var(--accent-subtle); color: var(--accent); }
-.sp-result-c { background: var(--accent-subtle); color: var(--accent); }
-.sp-result .val { font-size: 1.5em; font-weight: 800; }
-.sp-result .lbl { font-size: 0.7em; opacity: 0.88; margin-top: 0.3em; line-height: 1.4; }
-
-/* ── Publisher logo ── */
-.sp-publisher {
-  display: flex; justify-content: flex-end; align-items: center;
-  gap: 0.6em; margin-top: 2em; padding-top: 1em;
-  border-top: 1px solid var(--separator);
-}
-.sp-publisher img {
-  height: 32px; width: auto; object-fit: contain;
-  opacity: 0.35;
-  transition: opacity 0.3s;
-}
-.sp-publisher img:hover { opacity: 0.7; }
-.sp-publisher span {
-  font-size: 0.7em; color: var(--text-tertiary); font-weight: 500;
-}
-</style>
 
 <div class="sp">
 
@@ -168,7 +33,7 @@ MathJax = {
     <img src="{{ base_path }}/images/logos/inria.png" alt="INRIA" />
     <img src="{{ base_path }}/images/logos/mediakind.svg" alt="MediaKind" />
   </div>
-  <div class="sp-hero-venue">✅ Accepted (Oral) · IEEE MMSP 2026</div>
+  <div class="sp-hero-venue">Accepted (Oral) · IEEE MMSP 2026</div>
   <div class="sp-hero-title">
     A <em>Projection-Based</em> Surrogate Gradient Interpretation<br/>for Neural Codec Wrappers
   </div>
@@ -190,7 +55,7 @@ MathJax = {
     <span class="sp-tag">Surrogate Gradient</span>
   </div>
   <div class="sp-buttons">
-    <a class="sp-btn sp-btn-primary" href="https://hal.science/hal-05653605v1" target="_blank">📄 HAL preprint</a>
+    <a class="sp-btn sp-btn-primary" href="https://hal.science/hal-05653605v1" target="_blank">HAL preprint</a>
   </div>
 </div>
 
@@ -255,15 +120,15 @@ $$\mathbf{J}_{\text{Proj}} = \mathbf{I} - \frac{\boldsymbol{\epsilon}\,(\boldsym
 <div class="sp-section-title">Contributions</div>
 <div class="sp-grid">
   <div class="sp-card">
-    <strong>🔍 New interpretation</strong>
+    <strong>New interpretation</strong>
     Reinterprets the SCALED surrogate gradient as a first-order local approximation of the codec.
   </div>
   <div class="sp-card">
-    <strong>🔁 Beyond downscaling</strong>
+    <strong>Beyond downscaling</strong>
     Extends surrogate gradient training from downscaling-only to full neural codec wrappers (pre + post processing).
   </div>
   <div class="sp-card">
-    <strong>📊 Multi-codec validation</strong>
+    <strong>Multi-codec validation</strong>
     Demonstrated on both x264 (H.264) and VVenC (VVC/H.266) with large BD-Rate improvements.
   </div>
 </div>
